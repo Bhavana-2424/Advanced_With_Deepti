@@ -1,3 +1,4 @@
+zz<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -263,3 +264,13 @@ Thumbs.db
 # Sensitive incident-level research data
 module-b/data/study_area_incidents.csv
 FIR_Details_Data.csv
+=======
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+!.env.example
+>>>>>>> 680c38edb0c9dfda1252f1c78d96d2570b86a41f
